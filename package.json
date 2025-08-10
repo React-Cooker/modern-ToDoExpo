@@ -1,5 +1,5 @@
 {
-  "name": "todoapp",
+  "name": "modern-todo-expo",
   "main": "expo-router/entry",
   "version": "1.0.0",
   "scripts": {
@@ -48,6 +48,10 @@
     "eslint": "^9.25.0",
     "eslint-config-expo": "~9.2.0",
     "typescript": "~5.8.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/React-Cooker/modern-ToDoExpo.git"
   },
   "private": true
 }
